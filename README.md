@@ -1,7 +1,7 @@
 # unity-2d-space-shooter
 
 ---
-A 2d space shooter wave game made by Jonah Taylor
+A 2D space shooter, wave survival game, made by Jonah Taylor
 ---
 
 The goal of the game is to beat wave 10 as fast as possible.
